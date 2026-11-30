@@ -1175,13 +1175,13 @@
       "deployments_url": "https://api.github.com/repos/amiantos/bradroot.me/deployments",
       "created_at": "2018-05-06T02:16:59Z",
       "updated_at": "2026-11-12T07:00:09Z",
-      "pushed_at": "2026-11-27T06:00:02Z",
+      "pushed_at": "2026-11-29T06:00:01Z",
       "git_url": "git://github.com/amiantos/bradroot.me.git",
       "ssh_url": "git@github.com:amiantos/bradroot.me.git",
       "clone_url": "https://github.com/amiantos/bradroot.me.git",
       "svn_url": "https://github.com/amiantos/bradroot.me",
       "homepage": "https://bradroot.me",
-      "size": 18401,
+      "size": 18444,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "JavaScript",
@@ -4066,16 +4066,16 @@
       "releases_url": "https://api.github.com/repos/amiantos/lurker/releases{/id}",
       "deployments_url": "https://api.github.com/repos/amiantos/lurker/deployments",
       "created_at": "2026-05-07T06:56:39Z",
-      "updated_at": "2026-11-27T12:37:50Z",
-      "pushed_at": "2026-11-28T05:28:19Z",
+      "updated_at": "2026-11-29T14:04:18Z",
+      "pushed_at": "2026-11-29T18:28:45Z",
       "git_url": "git://github.com/amiantos/lurker.git",
       "ssh_url": "git@github.com:amiantos/lurker.git",
       "clone_url": "https://github.com/amiantos/lurker.git",
       "svn_url": "https://github.com/amiantos/lurker",
       "homepage": "https://lurker.chat",
-      "size": 31264,
-      "stargazers_count": 115,
-      "watchers_count": 115,
+      "size": 31999,
+      "stargazers_count": 118,
+      "watchers_count": 118,
       "language": "TypeScript",
       "has_issues": true,
       "has_projects": false,
@@ -4083,11 +4083,11 @@
       "has_wiki": false,
       "has_pages": false,
       "has_discussions": false,
-      "forks_count": 21,
+      "forks_count": 22,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 118,
+      "open_issues_count": 113,
       "license": {
         "key": "mpl-2.0",
         "name": "Mozilla Public License 2.0",
@@ -4111,9 +4111,9 @@
         "xdcc"
       ],
       "visibility": "public",
-      "forks": 21,
-      "open_issues": 118,
-      "watchers": 115,
+      "forks": 22,
+      "open_issues": 113,
+      "watchers": 118,
       "default_branch": "main"
     },
     {
@@ -6873,7 +6873,7 @@
     }
   ],
   "aihorde": {
-    "images_generated": "54,964",
+    "images_generated": "55,158",
     "kudos": null
   },
   "stairesSongs": [
@@ -6977,5 +6977,5 @@
       "pubDate_formatted": "Feb 15"
     }
   ],
-  "_fetchedAt": 1795845601759
+  "_fetchedAt": 1796018401912
 }
