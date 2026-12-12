@@ -1284,13 +1284,13 @@
       "deployments_url": "https://api.github.com/repos/amiantos/bradroot.me/deployments",
       "created_at": "2018-05-06T02:16:59Z",
       "updated_at": "2026-11-12T07:00:09Z",
-      "pushed_at": "2026-12-09T06:00:02Z",
+      "pushed_at": "2026-12-11T06:00:02Z",
       "git_url": "git://github.com/amiantos/bradroot.me.git",
       "ssh_url": "git@github.com:amiantos/bradroot.me.git",
       "clone_url": "https://github.com/amiantos/bradroot.me.git",
       "svn_url": "https://github.com/amiantos/bradroot.me",
       "homepage": "https://bradroot.me",
-      "size": 18686,
+      "size": 18730,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "JavaScript",
@@ -4176,13 +4176,13 @@
       "deployments_url": "https://api.github.com/repos/amiantos/lurker/deployments",
       "created_at": "2026-05-07T06:56:39Z",
       "updated_at": "2026-12-09T15:20:03Z",
-      "pushed_at": "2026-12-10T03:00:28Z",
+      "pushed_at": "2026-12-11T22:12:52Z",
       "git_url": "git://github.com/amiantos/lurker.git",
       "ssh_url": "git@github.com:amiantos/lurker.git",
       "clone_url": "https://github.com/amiantos/lurker.git",
       "svn_url": "https://github.com/amiantos/lurker",
       "homepage": "https://lurker.chat",
-      "size": 34199,
+      "size": 34716,
       "stargazers_count": 124,
       "watchers_count": 124,
       "language": "TypeScript",
@@ -4196,7 +4196,7 @@
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 161,
+      "open_issues_count": 170,
       "license": {
         "key": "mpl-2.0",
         "name": "Mozilla Public License 2.0",
@@ -4221,7 +4221,7 @@
       ],
       "visibility": "public",
       "forks": 23,
-      "open_issues": 161,
+      "open_issues": 170,
       "watchers": 124,
       "default_branch": "main"
     },
@@ -6982,7 +6982,7 @@
     }
   ],
   "aihorde": {
-    "images_generated": "56,031",
+    "images_generated": "56,229",
     "kudos": null
   },
   "stairesSongs": [
@@ -7086,5 +7086,5 @@
       "pubDate_formatted": "Feb 15"
     }
   ],
-  "_fetchedAt": 1796882401740
+  "_fetchedAt": 1797055201359
 }
