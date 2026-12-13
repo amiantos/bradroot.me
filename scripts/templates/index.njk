@@ -307,9 +307,9 @@
 
             {# Ealain #}
             <div class="dashboard-card dashboard-card--compact">
-              <h3 class="dashboard-card__title dashboard-card__title--irc">
+              <h3 class="dashboard-card__title dashboard-card__title--split">
                 Ealain
-                <a href="https://github.com/amiantos/ealain" target="_blank" rel="noopener" class="irc-chat__join-btn">Learn More</a>
+                <a href="https://github.com/amiantos/ealain" target="_blank" rel="noopener" class="dashboard-card__title-link">Learn More</a>
               </h3>
               {% if ealain_images and ealain_images.length > 1 %}
               <div class="dashboard-card__media ealain-slideshow" data-images='{{ ealain_images | dump | safe }}'>
@@ -336,18 +336,16 @@
             </div>
           </div>
 
-          {# Row 3: IRC Chat (full width) #}
+          {# Row 3: GitHub activity feed (full width) #}
           <div class="dashboard-row">
-            <div class="dashboard-card dashboard-card--irc">
-              <h3 class="dashboard-card__title dashboard-card__title--irc">
-                <a href="ircs://irc.libera.chat:6697/#amiantos">#amiantos on Libera.Chat</a>
-                <a href="https://web.libera.chat/#amiantos" target="_blank" rel="noopener" class="irc-chat__join-btn">Join Chat</a>
+            <div class="dashboard-card dashboard-card--activity">
+              <h3 class="dashboard-card__title dashboard-card__title--split">
+                <a href="https://github.com/amiantos?tab=repositories">Stars, Forks &amp; Releases</a>
+                <a href="https://web.libera.chat/#amiantos" target="_blank" rel="noopener" class="dashboard-card__title-link">Chat on Libera</a>
               </h3>
-              <div class="irc-chat" id="irc-chat">
-                <div class="irc-chat__messages" id="irc-messages">
-                  <p class="irc-chat__empty">Loading chat log...</p>
-                </div>
-              </div>
+              <ul class="gh-activity" id="gh-activity-list">
+                <li class="gh-activity__empty">Loading activity...</li>
+              </ul>
             </div>
           </div>
 
@@ -368,7 +366,7 @@
 
   <script src="js/bauhaus-bg.js"></script>
   <script src="js/ealain-slideshow.js"></script>
-  <script src="js/irc-chat.js"></script>
+  <script src="js/github-activity.js"></script>
   <script async defer src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
   <noscript><img src="https://queue.simpleanalyticscdn.com/noscript.gif" alt="" referrerpolicy="no-referrer-when-downgrade"></noscript>
 </body>
