@@ -569,61 +569,93 @@ img {
   font-style: italic;
 }
 
-/* --- IRC Chat --- */
-.dashboard-card--irc {
+/* --- GitHub Activity Feed --- */
+.dashboard-card--activity {
   padding-bottom: 0;
 }
 
-.irc-chat {
+.gh-activity {
+  list-style: none;
   margin: 0 -20px;
-}
-
-.irc-chat__messages {
   height: 225px;
   overflow-y: auto;
-  padding: 12px 16px;
+  padding: 4px 16px 12px;
+}
+
+.gh-activity__item {
   display: flex;
-  flex-direction: column;
-  gap: 1px;
-}
-
-.irc-chat__line {
+  align-items: center;
+  gap: 8px;
+  padding: 5px 0;
   font-size: 0.8rem;
-  line-height: 1.5;
+  line-height: 1.4;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
 }
 
-.irc-chat__line--event {
+.gh-activity__item:last-child {
+  border-bottom: none;
+}
+
+.gh-activity__glyph {
+  flex-shrink: 0;
+  width: 1em;
+  text-align: center;
   color: var(--text-muted);
-  font-style: italic;
-  font-size: 0.75rem;
 }
 
-.irc-chat__time {
-  color: var(--text-muted);
-  margin-right: 8px;
-  font-size: 0.75rem;
+.gh-activity__item--star .gh-activity__glyph {
+  color: var(--yellow);
 }
 
-.irc-chat__nick {
+.gh-activity__item--fork .gh-activity__glyph {
+  color: var(--blue);
+}
+
+.gh-activity__item--release .gh-activity__glyph {
+  color: var(--red);
+}
+
+.gh-activity__avatar {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: var(--surface);
+}
+
+.gh-activity__text {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.gh-activity__text a {
+  text-decoration: none;
   font-weight: 700;
 }
 
-.irc-chat__text {
-  word-break: break-word;
+.gh-activity__time {
+  flex-shrink: 0;
+  color: var(--text-muted);
+  font-size: 0.75rem;
 }
 
-.irc-chat__text a {
-  text-decoration: underline;
-  word-break: break-all;
+.gh-activity__empty {
+  padding: 8px 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-style: italic;
 }
 
-.dashboard-card__title--irc {
+.dashboard-card__title--split {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
 }
 
-.irc-chat__join-btn {
+.dashboard-card__title-link {
   font-size: 0.75rem;
   color: var(--text-muted);
   text-transform: uppercase;
