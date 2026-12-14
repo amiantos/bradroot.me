@@ -1283,17 +1283,17 @@
       "releases_url": "https://api.github.com/repos/amiantos/bradroot.me/releases{/id}",
       "deployments_url": "https://api.github.com/repos/amiantos/bradroot.me/deployments",
       "created_at": "2018-05-06T02:16:59Z",
-      "updated_at": "2026-11-12T07:00:09Z",
-      "pushed_at": "2026-12-11T06:00:02Z",
+      "updated_at": "2026-12-13T07:00:05Z",
+      "pushed_at": "2026-12-14T01:31:26Z",
       "git_url": "git://github.com/amiantos/bradroot.me.git",
       "ssh_url": "git@github.com:amiantos/bradroot.me.git",
       "clone_url": "https://github.com/amiantos/bradroot.me.git",
       "svn_url": "https://github.com/amiantos/bradroot.me",
       "homepage": "https://bradroot.me",
-      "size": 18730,
+      "size": 18794,
       "stargazers_count": 0,
       "watchers_count": 0,
-      "language": "JavaScript",
+      "language": "HTML",
       "has_issues": true,
       "has_projects": true,
       "has_downloads": false,
@@ -4175,16 +4175,16 @@
       "releases_url": "https://api.github.com/repos/amiantos/lurker/releases{/id}",
       "deployments_url": "https://api.github.com/repos/amiantos/lurker/deployments",
       "created_at": "2026-05-07T06:56:39Z",
-      "updated_at": "2026-12-09T15:20:03Z",
-      "pushed_at": "2026-12-11T22:12:52Z",
+      "updated_at": "2026-12-14T03:18:03Z",
+      "pushed_at": "2026-12-14T05:06:52Z",
       "git_url": "git://github.com/amiantos/lurker.git",
       "ssh_url": "git@github.com:amiantos/lurker.git",
       "clone_url": "https://github.com/amiantos/lurker.git",
       "svn_url": "https://github.com/amiantos/lurker",
       "homepage": "https://lurker.chat",
-      "size": 34716,
-      "stargazers_count": 124,
-      "watchers_count": 124,
+      "size": 35970,
+      "stargazers_count": 128,
+      "watchers_count": 128,
       "language": "TypeScript",
       "has_issues": true,
       "has_projects": false,
@@ -4192,11 +4192,11 @@
       "has_wiki": false,
       "has_pages": false,
       "has_discussions": false,
-      "forks_count": 23,
+      "forks_count": 24,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 170,
+      "open_issues_count": 175,
       "license": {
         "key": "mpl-2.0",
         "name": "Mozilla Public License 2.0",
@@ -4220,9 +4220,9 @@
         "xdcc"
       ],
       "visibility": "public",
-      "forks": 23,
-      "open_issues": 170,
-      "watchers": 124,
+      "forks": 24,
+      "open_issues": 175,
+      "watchers": 128,
       "default_branch": "main"
     },
     {
@@ -4310,11 +4310,11 @@
       "has_wiki": false,
       "has_pages": false,
       "has_discussions": false,
-      "forks_count": 1,
+      "forks_count": 2,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 0,
+      "open_issues_count": 1,
       "license": {
         "key": "mpl-2.0",
         "name": "Mozilla Public License 2.0",
@@ -4329,8 +4329,8 @@
       "pull_request_creation_policy": "all",
       "topics": [],
       "visibility": "public",
-      "forks": 1,
-      "open_issues": 0,
+      "forks": 2,
+      "open_issues": 1,
       "watchers": 8,
       "default_branch": "main"
     },
@@ -5739,13 +5739,13 @@
       "deployments_url": "https://api.github.com/repos/amiantos/snitch/deployments",
       "created_at": "2026-04-29T21:25:53Z",
       "updated_at": "2026-10-28T07:26:47Z",
-      "pushed_at": "2026-11-24T19:16:52Z",
+      "pushed_at": "2026-12-13T09:09:45Z",
       "git_url": "git://github.com/amiantos/snitch.git",
       "ssh_url": "git@github.com:amiantos/snitch.git",
       "clone_url": "https://github.com/amiantos/snitch.git",
       "svn_url": "https://github.com/amiantos/snitch",
       "homepage": null,
-      "size": 168,
+      "size": 167,
       "stargazers_count": 2,
       "watchers_count": 2,
       "language": "JavaScript",
@@ -6982,47 +6982,48 @@
     }
   ],
   "aihorde": {
-    "images_generated": "56,454",
-    "kudos": "7,072,006"
+    "images_generated": "56,486",
+    "kudos": "7,074,069"
   },
   "stairesSongs": [
     {
       "title": "Possum Dixon - Watch The Girl Destroy Me",
       "link": "https://staires.org/2026/11/12/possum-dixon-watch-the-girl-destroy-me/",
       "pubDate": "Thu, 12 Nov 2026 20:16:00 GMT",
-      "youtubeId": "Id1T5pn_o7E",
       "pubDate_formatted": "Nov 12"
     },
     {
       "title": "Combat Naps - Nothing Ever Happens",
       "link": "https://staires.org/2026/11/10/combat-naps-nothing-ever-happens/",
       "pubDate": "Tue, 10 Nov 2026 22:20:00 GMT",
-      "youtubeId": "ejyU9YXAdrM",
       "pubDate_formatted": "Nov 10"
     },
     {
       "title": "Emitt Rhodes - With My Face On The Floor",
       "link": "https://staires.org/2026/11/09/emitt-rhodes-with-my-face-on-the-floor/",
       "pubDate": "Mon, 09 Nov 2026 21:30:00 GMT",
-      "youtubeId": "wctYnjv9S2w",
       "pubDate_formatted": "Nov 9"
     },
     {
       "title": "Turbowolf - Solid Gold",
       "link": "https://staires.org/2026/11/03/turbowolf-solid-gold/",
       "pubDate": "Tue, 03 Nov 2026 21:41:00 GMT",
-      "youtubeId": "FC-TAZrhYFo",
       "pubDate_formatted": "Nov 3"
     },
     {
       "title": "Formal Sppeedwear - Indecent",
       "link": "https://staires.org/2026/10/25/formal-sppeedwear-indecent/",
       "pubDate": "Sun, 25 Oct 2026 18:25:00 GMT",
-      "youtubeId": "IXhOi6937vU",
       "pubDate_formatted": "Oct 25"
     }
   ],
   "floatedPosts": [
+    {
+      "title": "today has been a good day for lurker. i got...",
+      "link": "https://ihavebeenfloated.org/2026/12/13/today-has-been-a-good-day-for-lurker-i-got/",
+      "pubDate": "Mon, 14 Dec 2026 01:22:00 GMT",
+      "pubDate_formatted": "Dec 13"
+    },
     {
       "title": "Honestly, the sheer audacity of cropping free...",
       "link": "https://ihavebeenfloated.org/2026/12/09/honestly-the-sheer-audacity-of-cropping-free/",
@@ -7046,12 +7047,6 @@
       "link": "https://ihavebeenfloated.org/2026/11/26/lol-some-follow-up-on-this-https-ihavebeenfloated/",
       "pubDate": "Fri, 27 Nov 2026 06:38:00 GMT",
       "pubDate_formatted": "Nov 26"
-    },
-    {
-      "title": "I don't think hate mobs of any kind, no matter...",
-      "link": "https://ihavebeenfloated.org/2026/11/24/i-don-t-think-hate-mobs-of-any-kind-no-matter-how/",
-      "pubDate": "Wed, 25 Nov 2026 05:48:00 GMT",
-      "pubDate_formatted": "Nov 24"
     }
   ],
   "amiantosPosts": [
@@ -7086,5 +7081,5 @@
       "pubDate_formatted": "Feb 15"
     }
   ],
-  "_fetchedAt": 1797055201359
+  "_fetchedAt": 1797228001917
 }
