@@ -8,6 +8,9 @@ services:
       - /app/scripts/node_modules
       - ~/.ssh/id_ed25519:/root/.ssh/id_ed25519:ro
       - ~/.ssh/known_hosts:/root/.ssh/known_hosts:ro
+    env_file:
+      - path: .env
+        required: false
     environment:
       - GIT_AUTHOR_NAME=Brad Root
       - GIT_AUTHOR_EMAIL=bradroot@me.com

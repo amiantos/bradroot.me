@@ -202,82 +202,7 @@
         </div>
         <div class="dashboard-grid">
 
-          {# Row 1: Playing + Listening + Watching (three columns) #}
-          <div class="dashboard-row dashboard-row--third">
-
-            {# Playing #}
-            <div class="dashboard-card">
-              <h3 class="dashboard-card__title">Playing</h3>
-              {% if games and games.length > 0 %}
-              <div class="dashboard-card__media">
-                {% if games[0].image %}
-                <img src="{{ games[0].image }}" alt="{{ games[0].name }}">
-                {% endif %}
-              </div>
-              <div class="dashboard-game__name">
-                {% if games[0].link %}
-                <a href="{{ games[0].link }}">{{ games[0].name }}</a>
-                {% else %}
-                {{ games[0].name }}
-                {% endif %}
-              </div>
-              {% else %}
-              <div class="dashboard-card__media dashboard-card__media--placeholder"></div>
-              <p class="dashboard-card__empty">Nothing right now</p>
-              {% endif %}
-            </div>
-
-            {# Listening — Latest staires.org song #}
-            <div class="dashboard-card">
-              <h3 class="dashboard-card__title">Listening</h3>
-              {% if staires_songs and staires_songs.length > 0 %}
-              <div class="dashboard-card__media">
-                {% if staires_songs[0].youtubeId %}
-                <iframe src="https://www.youtube.com/embed/{{ staires_songs[0].youtubeId }}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                {% endif %}
-              </div>
-              {% set parts = staires_songs[0].title.split(' - ') %}
-              <div class="listening-info">
-                <div class="listening-info__row">
-                  <span class="listening-info__label">Artist</span>
-                  <span class="listening-info__value">{{ parts[0] }}</span>
-                </div>
-                <div class="listening-info__row">
-                  <span class="listening-info__label">Song</span>
-                  <span class="listening-info__value"><a href="{{ staires_songs[0].link }}">{{ parts | slice(1) | first | join(' - ') if parts.length > 2 else parts[1] }}</a></span>
-                </div>
-              </div>
-              {% else %}
-              <div class="dashboard-card__media dashboard-card__media--placeholder"></div>
-              <p class="dashboard-card__empty">Nothing right now</p>
-              {% endif %}
-            </div>
-
-            {# Watching #}
-            <div class="dashboard-card">
-              <h3 class="dashboard-card__title">Watching</h3>
-              {% if watching and watching.length > 0 %}
-              <div class="dashboard-card__media">
-                {% if watching[0].image %}
-                <img src="{{ watching[0].image }}" alt="{{ watching[0].name }}">
-                {% endif %}
-              </div>
-              <div class="dashboard-game__name">
-                {% if watching[0].link %}
-                <a href="{{ watching[0].link }}">{{ watching[0].name }}</a>
-                {% else %}
-                {{ watching[0].name }}
-                {% endif %}
-              </div>
-              {% else %}
-              <div class="dashboard-card__media dashboard-card__media--placeholder"></div>
-              <p class="dashboard-card__empty">Nothing right now</p>
-              {% endif %}
-            </div>
-
-          </div>
-
-          {# Row 2: GitHub Activity + Ealain (two columns) #}
+          {# Row 1: GitHub Activity + Ealain (two columns) #}
           <div class="dashboard-row dashboard-row--half">
             {# GitHub Activity #}
             {% if recent_repos and recent_repos.length > 0 %}
@@ -336,7 +261,7 @@
             </div>
           </div>
 
-          {# Row 3: GitHub activity feed (full width) #}
+          {# Row 2: GitHub activity feed (full width) #}
           <div class="dashboard-row">
             <div class="dashboard-card dashboard-card--activity">
               <h3 class="dashboard-card__title dashboard-card__title--split">

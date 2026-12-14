@@ -39,7 +39,7 @@ function loadJSON(filepath) {
 
 export function render(siteData = {}) {
   const featuredProjects = loadJSON(join(DATA_DIR, 'featured-projects.json')) || [];
-  const manualData = loadJSON(join(DATA_DIR, 'manual.json')) || { games: [] };
+  const manualData = loadJSON(join(DATA_DIR, 'manual.json')) || {};
 
   // Merge star counts into featured projects if we have GitHub data
   const allRepos = siteData.repos || [];
@@ -94,8 +94,6 @@ export function render(siteData = {}) {
     other_repos: otherRepos,
     recent_repos: recentRepos,
     aihorde: siteData.aihorde || null,
-    games: manualData.games || [],
-    watching: manualData.watching || [],
     staires_songs: siteData.stairesSongs || [],
     floated_posts: siteData.floatedPosts || [],
     amiantos_posts: siteData.amiantosPosts || [],

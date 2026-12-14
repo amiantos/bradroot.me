@@ -1,18 +1,4 @@
 {
-  "games": [
-    {
-      "name": "Xenoblade Chronicles",
-      "image": "images/games/xenoblade-chronicles.jpg",
-      "link": "https://www.nintendo.com/us/store/products/xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition-switch-2/?srsltid=AfmBOoqFg0m-q129KIo0_SO7IdAHAfPPDKeGJIka0p3ui6r1m6IDd_F2"
-    }
-  ],
-  "watching": [
-    {
-      "name": "Needy Girl Overdose",
-      "image": "images/watching/needy-girl-overdose.jpg",
-      "link": "https://www.crunchyroll.com/series/GT00371863/needy-girl-overdose"
-    }
-  ],
   "hidden_repos": [
     "AI-Horde-Styles-Previews",
     "lurker-ios",

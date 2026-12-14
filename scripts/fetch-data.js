@@ -1,12 +1,8 @@
-import { readFileSync } from 'fs';
 import { fileURLToPath } from 'url';
-import { dirname, join } from 'path';
-
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = dirname(__filename);
-const DATA_DIR = join(__dirname, 'data');
 
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN || '';
+// The style's shared_key (and its kudos total) is only returned to its owner.
+const AIHORDE_API_KEY = process.env.AIHORDE_API_KEY || '';
 
 function githubHeaders() {
   const headers = { 'Accept': 'application/vnd.github.v3+json' };
@@ -67,19 +63,6 @@ export async function fetchStairesRSS() {
     }
     const xml = await res.text();
     const items = parseRSSItems(xml).slice(0, 5);
-
-    // Try to extract YouTube video ID from description CDATA
-    const itemRegex = /<item>([\s\S]*?)<\/item>/g;
-    let match;
-    let i = 0;
-    while ((match = itemRegex.exec(xml)) !== null && i < 5) {
-      const desc = match[1];
-      const ytMatch = desc.match(/youtube\.com\/embed\/([A-Za-z0-9_-]+)/);
-      if (ytMatch && items[i]) {
-        items[i].youtubeId = ytMatch[1];
-      }
-      i++;
-    }
 
     // Format dates
     for (const item of items) {
@@ -152,11 +135,9 @@ export async function fetchAmiantosRSS() {
 
 export async function fetchAIHordeStats() {
   try {
-    const res = await fetch('https://aihorde.net/api/v2/styles/image/ec929308-bfcf-47b2-92c1-07abdfbc682f', {
-      headers: {
-        'Client-Agent': 'bradroot-me:1:bradroot@me.com',
-      },
-    });
+    const headers = { 'Client-Agent': 'bradroot-me:1:bradroot@me.com' };
+    if (AIHORDE_API_KEY) headers['apikey'] = AIHORDE_API_KEY;
+    const res = await fetch('https://aihorde.net/api/v2/styles/image/ec929308-bfcf-47b2-92c1-07abdfbc682f', { headers });
     if (!res.ok) {
       console.error(`AI Horde API error: ${res.status}`);
       return null;
@@ -169,14 +150,6 @@ export async function fetchAIHordeStats() {
   } catch (err) {
     console.error('AI Horde fetch failed:', err.message);
     return null;
-  }
-}
-
-export function loadManualData() {
-  try {
-    return JSON.parse(readFileSync(join(DATA_DIR, 'manual.json'), 'utf-8'));
-  } catch {
-    return { games: [] };
   }
 }
 
