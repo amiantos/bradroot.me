@@ -13,6 +13,9 @@ const DATA_DIR = join(__dirname, 'data');
 // Configure Nunjucks
 const env = nunjucks.configure(TEMPLATES_DIR, {
   autoescape: true,
+  // The admin server is long-running; without this it keeps rendering the
+  // template it compiled at startup and silently reverts template edits.
+  noCache: true,
   trimBlocks: true,
   lstripBlocks: true,
 });
