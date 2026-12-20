@@ -1284,13 +1284,13 @@
       "deployments_url": "https://api.github.com/repos/amiantos/bradroot.me/deployments",
       "created_at": "2018-05-06T02:16:59Z",
       "updated_at": "2026-12-13T07:00:05Z",
-      "pushed_at": "2026-12-17T06:00:02Z",
+      "pushed_at": "2026-12-19T06:00:02Z",
       "git_url": "git://github.com/amiantos/bradroot.me.git",
       "ssh_url": "git@github.com:amiantos/bradroot.me.git",
       "clone_url": "https://github.com/amiantos/bradroot.me.git",
       "svn_url": "https://github.com/amiantos/bradroot.me",
       "homepage": "https://bradroot.me",
-      "size": 17818,
+      "size": 17827,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "HTML",
@@ -4175,16 +4175,16 @@
       "releases_url": "https://api.github.com/repos/amiantos/lurker/releases{/id}",
       "deployments_url": "https://api.github.com/repos/amiantos/lurker/deployments",
       "created_at": "2026-05-07T06:56:39Z",
-      "updated_at": "2026-12-17T02:36:20Z",
-      "pushed_at": "2026-12-17T21:09:20Z",
+      "updated_at": "2026-12-19T17:43:53Z",
+      "pushed_at": "2026-12-19T21:01:30Z",
       "git_url": "git://github.com/amiantos/lurker.git",
       "ssh_url": "git@github.com:amiantos/lurker.git",
       "clone_url": "https://github.com/amiantos/lurker.git",
       "svn_url": "https://github.com/amiantos/lurker",
       "homepage": "https://lurker.chat",
-      "size": 33158,
-      "stargazers_count": 131,
-      "watchers_count": 131,
+      "size": 33307,
+      "stargazers_count": 134,
+      "watchers_count": 134,
       "language": "TypeScript",
       "has_issues": true,
       "has_projects": false,
@@ -4196,7 +4196,7 @@
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 188,
+      "open_issues_count": 192,
       "license": {
         "key": "mpl-2.0",
         "name": "Mozilla Public License 2.0",
@@ -4221,8 +4221,8 @@
       ],
       "visibility": "public",
       "forks": 24,
-      "open_issues": 188,
-      "watchers": 131,
+      "open_issues": 192,
+      "watchers": 134,
       "default_branch": "main"
     },
     {
@@ -4403,13 +4403,13 @@
       "deployments_url": "https://api.github.com/repos/amiantos/lurker-import/deployments",
       "created_at": "2026-12-17T20:45:20Z",
       "updated_at": "2026-12-17T20:52:42Z",
-      "pushed_at": "2026-12-17T20:47:18Z",
+      "pushed_at": "2026-12-18T19:11:00Z",
       "git_url": "git://github.com/amiantos/lurker-import.git",
       "ssh_url": "git@github.com:amiantos/lurker-import.git",
       "clone_url": "https://github.com/amiantos/lurker-import.git",
       "svn_url": "https://github.com/amiantos/lurker-import",
       "homepage": null,
-      "size": 42,
+      "size": 134,
       "stargazers_count": 1,
       "watchers_count": 1,
       "language": "TypeScript",
@@ -7091,10 +7091,16 @@
     }
   ],
   "aihorde": {
-    "images_generated": "56,785",
-    "kudos": "7,108,366"
+    "images_generated": "57,024",
+    "kudos": "7,131,652"
   },
   "stairesSongs": [
+    {
+      "title": "Music Go Music - Explorers of the Heart",
+      "link": "https://staires.org/2026/12/19/music-go-music-explorers-of-the-heart/",
+      "pubDate": "Sat, 19 Dec 2026 18:52:00 GMT",
+      "pubDate_formatted": "Dec 19"
+    },
     {
       "title": "Deeper - Build a Bridge",
       "link": "https://staires.org/2026/12/16/deeper-build-a-bridge/",
@@ -7118,12 +7124,6 @@
       "link": "https://staires.org/2026/11/09/emitt-rhodes-with-my-face-on-the-floor/",
       "pubDate": "Mon, 09 Nov 2026 21:30:00 GMT",
       "pubDate_formatted": "Nov 9"
-    },
-    {
-      "title": "Turbowolf - Solid Gold",
-      "link": "https://staires.org/2026/11/03/turbowolf-solid-gold/",
-      "pubDate": "Tue, 03 Nov 2026 21:41:00 GMT",
-      "pubDate_formatted": "Nov 3"
     }
   ],
   "floatedPosts": [
@@ -7190,5 +7190,5 @@
       "pubDate_formatted": "Feb 15"
     }
   ],
-  "_fetchedAt": 1797573601133
+  "_fetchedAt": 1797746401706
 }
