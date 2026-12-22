@@ -1284,13 +1284,13 @@
       "deployments_url": "https://api.github.com/repos/amiantos/bradroot.me/deployments",
       "created_at": "2018-05-06T02:16:59Z",
       "updated_at": "2026-12-13T07:00:05Z",
-      "pushed_at": "2026-12-19T06:00:02Z",
+      "pushed_at": "2026-12-21T06:00:02Z",
       "git_url": "git://github.com/amiantos/bradroot.me.git",
       "ssh_url": "git@github.com:amiantos/bradroot.me.git",
       "clone_url": "https://github.com/amiantos/bradroot.me.git",
       "svn_url": "https://github.com/amiantos/bradroot.me",
       "homepage": "https://bradroot.me",
-      "size": 17827,
+      "size": 17870,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "HTML",
@@ -4175,16 +4175,16 @@
       "releases_url": "https://api.github.com/repos/amiantos/lurker/releases{/id}",
       "deployments_url": "https://api.github.com/repos/amiantos/lurker/deployments",
       "created_at": "2026-05-07T06:56:39Z",
-      "updated_at": "2026-12-19T17:43:53Z",
-      "pushed_at": "2026-12-19T21:01:30Z",
+      "updated_at": "2026-12-22T02:57:13Z",
+      "pushed_at": "2026-12-22T04:13:30Z",
       "git_url": "git://github.com/amiantos/lurker.git",
       "ssh_url": "git@github.com:amiantos/lurker.git",
       "clone_url": "https://github.com/amiantos/lurker.git",
       "svn_url": "https://github.com/amiantos/lurker",
       "homepage": "https://lurker.chat",
-      "size": 33307,
-      "stargazers_count": 134,
-      "watchers_count": 134,
+      "size": 34328,
+      "stargazers_count": 136,
+      "watchers_count": 136,
       "language": "TypeScript",
       "has_issues": true,
       "has_projects": false,
@@ -4196,7 +4196,7 @@
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 192,
+      "open_issues_count": 195,
       "license": {
         "key": "mpl-2.0",
         "name": "Mozilla Public License 2.0",
@@ -4221,8 +4221,8 @@
       ],
       "visibility": "public",
       "forks": 24,
-      "open_issues": 192,
-      "watchers": 134,
+      "open_issues": 195,
+      "watchers": 136,
       "default_branch": "main"
     },
     {
@@ -4314,7 +4314,7 @@
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 1,
+      "open_issues_count": 2,
       "license": {
         "key": "mpl-2.0",
         "name": "Mozilla Public License 2.0",
@@ -4330,7 +4330,7 @@
       "topics": [],
       "visibility": "public",
       "forks": 2,
-      "open_issues": 1,
+      "open_issues": 2,
       "watchers": 10,
       "default_branch": "main"
     },
@@ -7091,8 +7091,8 @@
     }
   ],
   "aihorde": {
-    "images_generated": "57,024",
-    "kudos": "7,131,652"
+    "images_generated": "57,145",
+    "kudos": "7,156,384"
   },
   "stairesSongs": [
     {
@@ -7190,5 +7190,5 @@
       "pubDate_formatted": "Feb 15"
     }
   ],
-  "_fetchedAt": 1797746401706
+  "_fetchedAt": 1797919201875
 }
