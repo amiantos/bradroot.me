@@ -1284,13 +1284,13 @@
       "deployments_url": "https://api.github.com/repos/amiantos/bradroot.me/deployments",
       "created_at": "2018-05-06T02:16:59Z",
       "updated_at": "2026-12-13T07:00:05Z",
-      "pushed_at": "2026-12-21T06:00:02Z",
+      "pushed_at": "2026-12-23T06:00:02Z",
       "git_url": "git://github.com/amiantos/bradroot.me.git",
       "ssh_url": "git@github.com:amiantos/bradroot.me.git",
       "clone_url": "https://github.com/amiantos/bradroot.me.git",
       "svn_url": "https://github.com/amiantos/bradroot.me",
       "homepage": "https://bradroot.me",
-      "size": 17870,
+      "size": 17914,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "HTML",
@@ -4175,16 +4175,16 @@
       "releases_url": "https://api.github.com/repos/amiantos/lurker/releases{/id}",
       "deployments_url": "https://api.github.com/repos/amiantos/lurker/deployments",
       "created_at": "2026-05-07T06:56:39Z",
-      "updated_at": "2026-12-22T02:57:13Z",
-      "pushed_at": "2026-12-22T04:13:30Z",
+      "updated_at": "2026-12-23T17:27:21Z",
+      "pushed_at": "2026-12-23T19:30:52Z",
       "git_url": "git://github.com/amiantos/lurker.git",
       "ssh_url": "git@github.com:amiantos/lurker.git",
       "clone_url": "https://github.com/amiantos/lurker.git",
       "svn_url": "https://github.com/amiantos/lurker",
       "homepage": "https://lurker.chat",
-      "size": 34328,
-      "stargazers_count": 136,
-      "watchers_count": 136,
+      "size": 34329,
+      "stargazers_count": 139,
+      "watchers_count": 139,
       "language": "TypeScript",
       "has_issues": true,
       "has_projects": false,
@@ -4192,11 +4192,11 @@
       "has_wiki": false,
       "has_pages": false,
       "has_discussions": false,
-      "forks_count": 24,
+      "forks_count": 25,
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 195,
+      "open_issues_count": 201,
       "license": {
         "key": "mpl-2.0",
         "name": "Mozilla Public License 2.0",
@@ -4220,9 +4220,9 @@
         "xdcc"
       ],
       "visibility": "public",
-      "forks": 24,
-      "open_issues": 195,
-      "watchers": 136,
+      "forks": 25,
+      "open_issues": 201,
+      "watchers": 139,
       "default_branch": "main"
     },
     {
@@ -4730,13 +4730,13 @@
       "deployments_url": "https://api.github.com/repos/amiantos/lurker-marketing/deployments",
       "created_at": "2026-06-03T02:44:11Z",
       "updated_at": "2026-11-03T07:16:01Z",
-      "pushed_at": "2026-12-10T03:00:14Z",
+      "pushed_at": "2026-12-23T08:32:21Z",
       "git_url": "git://github.com/amiantos/lurker-marketing.git",
       "ssh_url": "git@github.com:amiantos/lurker-marketing.git",
       "clone_url": "https://github.com/amiantos/lurker-marketing.git",
       "svn_url": "https://github.com/amiantos/lurker-marketing",
       "homepage": null,
-      "size": 2895,
+      "size": 2896,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "HTML",
@@ -4833,13 +4833,13 @@
       "deployments_url": "https://api.github.com/repos/amiantos/lurker-previews/deployments",
       "created_at": "2026-08-11T02:36:17Z",
       "updated_at": "2026-11-11T20:25:28Z",
-      "pushed_at": "2026-12-08T06:15:08Z",
+      "pushed_at": "2026-12-22T06:14:54Z",
       "git_url": "git://github.com/amiantos/lurker-previews.git",
       "ssh_url": "git@github.com:amiantos/lurker-previews.git",
       "clone_url": "https://github.com/amiantos/lurker-previews.git",
       "svn_url": "https://github.com/amiantos/lurker-previews",
       "homepage": null,
-      "size": 454,
+      "size": 455,
       "stargazers_count": 2,
       "watchers_count": 2,
       "language": "TypeScript",
@@ -7091,8 +7091,8 @@
     }
   ],
   "aihorde": {
-    "images_generated": "57,145",
-    "kudos": "7,156,384"
+    "images_generated": "57,316",
+    "kudos": "7,185,052"
   },
   "stairesSongs": [
     {
@@ -7190,5 +7190,5 @@
       "pubDate_formatted": "Feb 15"
     }
   ],
-  "_fetchedAt": 1797919201875
+  "_fetchedAt": 1798092001151
 }
