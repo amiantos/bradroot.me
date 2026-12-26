@@ -1284,13 +1284,13 @@
       "deployments_url": "https://api.github.com/repos/amiantos/bradroot.me/deployments",
       "created_at": "2018-05-06T02:16:59Z",
       "updated_at": "2026-12-13T07:00:05Z",
-      "pushed_at": "2026-12-23T06:00:02Z",
+      "pushed_at": "2026-12-25T06:00:02Z",
       "git_url": "git://github.com/amiantos/bradroot.me.git",
       "ssh_url": "git@github.com:amiantos/bradroot.me.git",
       "clone_url": "https://github.com/amiantos/bradroot.me.git",
       "svn_url": "https://github.com/amiantos/bradroot.me",
       "homepage": "https://bradroot.me",
-      "size": 17914,
+      "size": 17958,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "HTML",
@@ -4175,16 +4175,16 @@
       "releases_url": "https://api.github.com/repos/amiantos/lurker/releases{/id}",
       "deployments_url": "https://api.github.com/repos/amiantos/lurker/deployments",
       "created_at": "2026-05-07T06:56:39Z",
-      "updated_at": "2026-12-23T17:27:21Z",
-      "pushed_at": "2026-12-23T19:30:52Z",
+      "updated_at": "2026-12-25T16:53:50Z",
+      "pushed_at": "2026-12-25T20:08:18Z",
       "git_url": "git://github.com/amiantos/lurker.git",
       "ssh_url": "git@github.com:amiantos/lurker.git",
       "clone_url": "https://github.com/amiantos/lurker.git",
       "svn_url": "https://github.com/amiantos/lurker",
       "homepage": "https://lurker.chat",
-      "size": 34329,
-      "stargazers_count": 139,
-      "watchers_count": 139,
+      "size": 38576,
+      "stargazers_count": 141,
+      "watchers_count": 141,
       "language": "TypeScript",
       "has_issues": true,
       "has_projects": false,
@@ -4196,7 +4196,7 @@
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 201,
+      "open_issues_count": 202,
       "license": {
         "key": "mpl-2.0",
         "name": "Mozilla Public License 2.0",
@@ -4221,8 +4221,8 @@
       ],
       "visibility": "public",
       "forks": 25,
-      "open_issues": 201,
-      "watchers": 139,
+      "open_issues": 202,
+      "watchers": 141,
       "default_branch": "main"
     },
     {
@@ -4402,16 +4402,16 @@
       "releases_url": "https://api.github.com/repos/amiantos/lurker-import/releases{/id}",
       "deployments_url": "https://api.github.com/repos/amiantos/lurker-import/deployments",
       "created_at": "2026-12-17T20:45:20Z",
-      "updated_at": "2026-12-17T20:52:42Z",
-      "pushed_at": "2026-12-18T19:11:00Z",
+      "updated_at": "2026-12-24T17:46:50Z",
+      "pushed_at": "2026-12-25T18:17:12Z",
       "git_url": "git://github.com/amiantos/lurker-import.git",
       "ssh_url": "git@github.com:amiantos/lurker-import.git",
       "clone_url": "https://github.com/amiantos/lurker-import.git",
       "svn_url": "https://github.com/amiantos/lurker-import",
       "homepage": null,
-      "size": 134,
-      "stargazers_count": 1,
-      "watchers_count": 1,
+      "size": 140,
+      "stargazers_count": 2,
+      "watchers_count": 2,
       "language": "TypeScript",
       "has_issues": true,
       "has_projects": true,
@@ -4440,7 +4440,7 @@
       "visibility": "public",
       "forks": 0,
       "open_issues": 0,
-      "watchers": 1,
+      "watchers": 2,
       "default_branch": "main"
     },
     {
@@ -4853,7 +4853,7 @@
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 4,
+      "open_issues_count": 5,
       "license": {
         "key": "mpl-2.0",
         "name": "Mozilla Public License 2.0",
@@ -4869,7 +4869,7 @@
       "topics": [],
       "visibility": "public",
       "forks": 1,
-      "open_issues": 4,
+      "open_issues": 5,
       "watchers": 2,
       "default_branch": "main"
     },
@@ -6929,7 +6929,7 @@
       "deployments_url": "https://api.github.com/repos/amiantos/writers-guild/deployments",
       "created_at": "2025-11-07T17:10:43Z",
       "updated_at": "2026-12-09T20:52:04Z",
-      "pushed_at": "2026-12-18T05:54:34Z",
+      "pushed_at": "2026-12-25T05:54:29Z",
       "git_url": "git://github.com/amiantos/writers-guild.git",
       "ssh_url": "git@github.com:amiantos/writers-guild.git",
       "clone_url": "https://github.com/amiantos/writers-guild.git",
@@ -7091,8 +7091,8 @@
     }
   ],
   "aihorde": {
-    "images_generated": "57,316",
-    "kudos": "7,185,052"
+    "images_generated": "57,444",
+    "kudos": "7,211,538"
   },
   "stairesSongs": [
     {
@@ -7128,6 +7128,12 @@
   ],
   "floatedPosts": [
     {
+      "title": "Apparently there's an overlap in the Venn diagram...",
+      "link": "https://ihavebeenfloated.org/2026/12/25/apparently-there-s-an-overlap-in-the-venn-diagram/",
+      "pubDate": "Fri, 25 Dec 2026 09:46:00 GMT",
+      "pubDate_formatted": "Dec 25"
+    },
+    {
       "title": "sniffle maybe these days will come back soon",
       "link": "https://ihavebeenfloated.org/2026/12/17/sniffle-maybe-these-days-will-come-back-soon/",
       "pubDate": "Thu, 17 Dec 2026 20:27:00 GMT",
@@ -7150,12 +7156,6 @@
       "link": "https://ihavebeenfloated.org/2026/12/05/the-point-is-that-we-live-in-a-society-where-all/",
       "pubDate": "Sat, 05 Dec 2026 18:32:00 GMT",
       "pubDate_formatted": "Dec 5"
-    },
-    {
-      "title": "another one bites the dust. what amuses me about...",
-      "link": "https://ihavebeenfloated.org/2026/12/03/another-one-bites-the-dust-https-www-bassi-io/",
-      "pubDate": "Thu, 03 Dec 2026 22:35:00 GMT",
-      "pubDate_formatted": "Dec 3"
     }
   ],
   "amiantosPosts": [
@@ -7190,5 +7190,5 @@
       "pubDate_formatted": "Feb 15"
     }
   ],
-  "_fetchedAt": 1798092001151
+  "_fetchedAt": 1798264801109
 }
