@@ -1284,13 +1284,13 @@
       "deployments_url": "https://api.github.com/repos/amiantos/bradroot.me/deployments",
       "created_at": "2018-05-06T02:16:59Z",
       "updated_at": "2026-12-13T07:00:05Z",
-      "pushed_at": "2026-12-28T06:00:02Z",
+      "pushed_at": "2026-12-30T06:00:02Z",
       "git_url": "git://github.com/amiantos/bradroot.me.git",
       "ssh_url": "git@github.com:amiantos/bradroot.me.git",
       "clone_url": "https://github.com/amiantos/bradroot.me.git",
       "svn_url": "https://github.com/amiantos/bradroot.me",
       "homepage": "https://bradroot.me",
-      "size": 18039,
+      "size": 18053,
       "stargazers_count": 0,
       "watchers_count": 0,
       "language": "HTML",
@@ -1386,14 +1386,14 @@
       "releases_url": "https://api.github.com/repos/amiantos/c64-ultimate-toolbox/releases{/id}",
       "deployments_url": "https://api.github.com/repos/amiantos/c64-ultimate-toolbox/deployments",
       "created_at": "2026-03-08T23:05:53Z",
-      "updated_at": "2026-12-18T01:52:06Z",
-      "pushed_at": "2026-07-18T17:47:50Z",
+      "updated_at": "2026-12-31T05:11:50Z",
+      "pushed_at": "2026-12-31T05:54:17Z",
       "git_url": "git://github.com/amiantos/c64-ultimate-toolbox.git",
       "ssh_url": "git@github.com:amiantos/c64-ultimate-toolbox.git",
       "clone_url": "https://github.com/amiantos/c64-ultimate-toolbox.git",
       "svn_url": "https://github.com/amiantos/c64-ultimate-toolbox",
-      "homepage": "https://discuss.bradroot.me/tags/c/projects/13/c64-ultimate-toolbox/36",
-      "size": 7563,
+      "homepage": "",
+      "size": 7680,
       "stargazers_count": 35,
       "watchers_count": 35,
       "language": "Swift",
@@ -1407,7 +1407,7 @@
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 1,
+      "open_issues_count": 0,
       "license": {
         "key": "mpl-2.0",
         "name": "Mozilla Public License 2.0",
@@ -1433,7 +1433,7 @@
       ],
       "visibility": "public",
       "forks": 2,
-      "open_issues": 1,
+      "open_issues": 0,
       "watchers": 35,
       "default_branch": "main"
     },
@@ -4176,13 +4176,13 @@
       "deployments_url": "https://api.github.com/repos/amiantos/lurker/deployments",
       "created_at": "2026-05-07T06:56:39Z",
       "updated_at": "2026-12-28T20:14:43Z",
-      "pushed_at": "2026-12-29T05:24:02Z",
+      "pushed_at": "2026-12-31T01:14:36Z",
       "git_url": "git://github.com/amiantos/lurker.git",
       "ssh_url": "git@github.com:amiantos/lurker.git",
       "clone_url": "https://github.com/amiantos/lurker.git",
       "svn_url": "https://github.com/amiantos/lurker",
       "homepage": "https://lurker.chat",
-      "size": 38418,
+      "size": 39081,
       "stargazers_count": 145,
       "watchers_count": 145,
       "language": "TypeScript",
@@ -4196,7 +4196,7 @@
       "mirror_url": null,
       "archived": false,
       "disabled": false,
-      "open_issues_count": 205,
+      "open_issues_count": 208,
       "license": {
         "key": "mpl-2.0",
         "name": "Mozilla Public License 2.0",
@@ -4221,7 +4221,7 @@
       ],
       "visibility": "public",
       "forks": 25,
-      "open_issues": 205,
+      "open_issues": 208,
       "watchers": 145,
       "default_branch": "main"
     },
@@ -5172,7 +5172,7 @@
       "releases_url": "https://api.github.com/repos/amiantos/pibar/releases{/id}",
       "deployments_url": "https://api.github.com/repos/amiantos/pibar/deployments",
       "created_at": "2020-05-17T20:12:12Z",
-      "updated_at": "2026-12-28T05:30:10Z",
+      "updated_at": "2026-12-30T22:45:57Z",
       "pushed_at": "2026-12-28T05:08:04Z",
       "git_url": "git://github.com/amiantos/pibar.git",
       "ssh_url": "git@github.com:amiantos/pibar.git",
@@ -5180,8 +5180,8 @@
       "svn_url": "https://github.com/amiantos/pibar",
       "homepage": "",
       "size": 11973,
-      "stargazers_count": 343,
-      "watchers_count": 343,
+      "stargazers_count": 344,
+      "watchers_count": 344,
       "language": "Swift",
       "has_issues": true,
       "has_projects": false,
@@ -5221,7 +5221,7 @@
       "visibility": "public",
       "forks": 6,
       "open_issues": 15,
-      "watchers": 343,
+      "watchers": 344,
       "default_branch": "master"
     },
     {
@@ -7091,8 +7091,8 @@
     }
   ],
   "aihorde": {
-    "images_generated": "57,722",
-    "kudos": "7,237,961"
+    "images_generated": "57,820",
+    "kudos": "7,252,256"
   },
   "stairesSongs": [
     {
@@ -7190,5 +7190,5 @@
       "pubDate_formatted": "Feb 15"
     }
   ],
-  "_fetchedAt": 1798524001949
+  "_fetchedAt": 1798696801424
 }
